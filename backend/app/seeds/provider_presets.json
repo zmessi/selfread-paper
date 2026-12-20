@@ -1,0 +1,74 @@
+[
+  {
+    "id": "deepseek",
+    "label": "DeepSeek (高性价比推荐)",
+    "provider_type": "openai_compat",
+    "base_url": "https://api.deepseek.com/v1",
+    "default_model": "deepseek-chat",
+    "requires_key": true
+  },
+  {
+    "id": "openai",
+    "label": "OpenAI (GPT-4o / GPT-4.1)",
+    "provider_type": "openai_compat",
+    "base_url": "https://api.openai.com/v1",
+    "default_model": "gpt-4o-mini",
+    "requires_key": true
+  },
+  {
+    "id": "openrouter",
+    "label": "OpenRouter (多模型聚合)",
+    "provider_type": "openai_compat",
+    "base_url": "https://openrouter.ai/api/v1",
+    "default_model": "deepseek/deepseek-chat-v3-0324",
+    "requires_key": true
+  },
+  {
+    "id": "dashscope",
+    "label": "通义千问 DashScope (Qwen)",
+    "provider_type": "openai_compat",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "default_model": "qwen-plus",
+    "requires_key": true
+  },
+  {
+    "id": "siliconflow",
+    "label": "硅基流动 SiliconFlow",
+    "provider_type": "openai_compat",
+    "base_url": "https://api.siliconflow.cn/v1",
+    "default_model": "deepseek-ai/DeepSeek-V3",
+    "requires_key": true
+  },
+  {
+    "id": "gemini_compat",
+    "label": "Google Gemini (OpenAI 兼容)",
+    "provider_type": "openai_compat",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "default_model": "gemini-2.5-flash",
+    "requires_key": true
+  },
+  {
+    "id": "kimi",
+    "label": "Moonshot Kimi",
+    "provider_type": "openai_compat",
+    "base_url": "https://api.moonshot.cn/v1",
+    "default_model": "moonshot-v1-8k",
+    "requires_key": true
+  },
+  {
+    "id": "ollama",
+    "label": "本地 Ollama (离线免费)",
+    "provider_type": "openai_compat",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "default_model": "qwen2.5:14b",
+    "requires_key": false
+  },
+  {
+    "id": "custom",
+    "label": "自定义 OpenAI 兼容接口",
+    "provider_type": "openai_compat",
+    "base_url": "https://",
+    "default_model": "",
+    "requires_key": true
+  }
+]
